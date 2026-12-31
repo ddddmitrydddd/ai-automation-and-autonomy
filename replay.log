@@ -1,0 +1,82 @@
+Fixed all 941 WB 229 occupations 353
+{'all_fixed_tasks': 941, 'all_fixed_soc': 353, 'workbank_fixed_tasks': 229, 'non_wb_fixed_tasks': 710, 'wb_single_expert_fixed_tasks': 2, 'strict_mode_tasks': 88, 'n_bootstrap': 1200, 'all_panel_rows': 54218, 'months': ['2026-04-01', '2026-05-01', '2026-06-01', '2026-07-01', '2026-08-01', '2026-09-01', '2026-10-01']}
+{
+  "fixed_tasks": 941,
+  "fixed_occupations": 353,
+  "complete_occupations": 339,
+  "complete_tasks": 881,
+  "complete_major_groups": 21,
+  "occupations_missing_any": [
+    "11-2032.00",
+    "13-1082.00",
+    "13-2051.00",
+    "13-2054.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.06",
+    "15-1299.07",
+    "15-2051.00",
+    "17-3028.00",
+    "19-4044.00",
+    "29-1212.00",
+    "39-1014.00",
+    "41-3091.00"
+  ],
+  "feature_missing_counts": {
+    "decision_freedom": 14,
+    "self_directed_goals": 14,
+    "error_consequence": 14,
+    "decision_impact": 14,
+    "teamwork": 14,
+    "repetition": 14,
+    "existing_automation": 14,
+    "computer_work": 14,
+    "decision_problem_solving": 14
+  },
+  "sources": {
+    "Work Context.txt": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/Work%20Context.txt",
+      "sha256_locally_observed": "d52948bc8457192a56fbf40f96168dcbfcbb3a7bdd1c22b097ab02e833dea190",
+      "scale": "CX",
+      "source_rows": 297676
+    },
+    "Work Activities.txt": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/Work%20Activities.txt",
+      "sha256_locally_observed": "c360f09974150f9e6553795c7f739178320967b56b6488a063f14068d4d8522e",
+      "scale": "IM",
+      "source_rows": 73308
+    }
+  },
+  "incumbent_only_complete_occupations": 227
+}
+COMPLETE
+{
+  "fixed_tasks": 941,
+  "exact_links": 1262,
+  "unique_GWA": 32,
+  "unique_DWA": 402,
+  "unique_IWA": 147,
+  "unique_groups": 9,
+  "multi_group_tasks": 178,
+  "single_group_tasks": 763,
+  "sources": {
+    "Tasks to DWAs.txt": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/Tasks%20to%20DWAs.txt",
+      "sha256_locally_observed": "2c63a5dfdc7888cef0a2719cb6e2d272e0106f7c863af4b22e3cf6173b7331ff"
+    },
+    "DWA Reference.txt": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/DWA%20Reference.txt",
+      "sha256_locally_observed": "62b95bb1cfe9d89e3b18ea5522108835e535fab3d10168acbaef16e1e783bd82"
+    },
+    "Task Statements.txt": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/Task%20Statements.txt",
+      "sha256_locally_observed": "093fae042127cddb2913f78e54c62a7ef6b7a82578d6ea1b60f928f6893470a7"
+    },
+    "Content Model Reference.txt": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/Content%20Model%20Reference.txt",
+      "sha256_locally_observed": "909f6ce0b4376227945dcc98101da909a0b516c9354afdc1a0a5143c5bffe810"
+    }
+  }
+}
+COMPLETE
+35 archival CSV/JSON comparisons passed (includes three copied inputs).

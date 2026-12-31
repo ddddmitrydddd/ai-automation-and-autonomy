@@ -1,0 +1,58 @@
+{
+  "tasks.csv": {
+    "url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/d2d83830e4fd6c3cf230fd815ad1f7686cf2adab/task_data/task_statement_with_metadata.csv",
+    "sha256_observed_and_checked": "25d67da26125b2c4008c9e9f1590ed4769969f8e19656043bf48be6ef4700d24"
+  },
+  "worker.csv": {
+    "url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/d2d83830e4fd6c3cf230fd815ad1f7686cf2adab/worker_data/domain_worker_desires.csv",
+    "sha256_observed_and_checked": "58e969946a4620bc2f8d1ebed954bfd60daf5798f851df32e79951d2f8b536a2"
+  },
+  "expert.csv": {
+    "url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/d2d83830e4fd6c3cf230fd815ad1f7686cf2adab/expert_ratings/expert_rated_technological_capability.csv",
+    "sha256_observed_and_checked": "3af00c0c69043cdd0f023fa56f0e076fdd7bb117bed64e046edd234be28197df"
+  },
+  "onet_tasks.tsv": {
+    "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/Task%20Statements.txt",
+    "sha256_observed_and_checked": "093fae042127cddb2913f78e54c62a7ef6b7a82578d6ea1b60f928f6893470a7"
+  },
+  "onet_dwas.tsv": {
+    "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/Tasks%20to%20DWAs.txt",
+    "sha256_observed_and_checked": "2c63a5dfdc7888cef0a2719cb6e2d272e0106f7c863af4b22e3cf6173b7331ff"
+  },
+  "1p_api.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/031142a/v1.0/1p_api.csv",
+    "sha256": "2896100089f7f78dd4f2f4ffc98fac3c3e8b4ea988aa30b4c559af4a1aa18ba8"
+  },
+  "README.md": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/031142a/v1.0/README.md",
+    "sha256": "098a6b0cb4881711ea42b5af07892bec7a0b78403bd90c72c1a1c372451acf72"
+  },
+  "claude_ai.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/031142a/v1.0/claude_ai.csv",
+    "sha256": "ed3f25026ca2d7664eb33d19bfb4e2385cb35cdb93e71da417ab48981eaa3e2f"
+  },
+  "claude_code.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/031142a/v1.0/claude_code.csv",
+    "sha256": "68ef66877138395db8b62722a9311e13d830baa28bb45790d9f2e7ed6810f7c7"
+  },
+  "manifest.json": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/031142a/v1.0/manifest.json",
+    "sha256_locally_observed": "ede1661e1c1c4e474f0290c19f26241e179ba1e965e678227027a8ed91c27bf0"
+  },
+  "worker_metadata.csv": {
+    "url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/d2d83830e4fd6c3cf230fd815ad1f7686cf2adab/worker_data/domain_worker_metadata.csv",
+    "sha256_locally_observed": "33927b3d82030c95a1b45d8bd79bd503fcde977944af142b505338ebd9aa12bd"
+  },
+  "stanford.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/enabling-independent-research/resolve/b1ef5f7248aaae61eac4241052a05bb583c77942/stanford_clusters.csv",
+    "sha256_locally_observed": "b18fa38b6dfb43b63d981ce9d233cae71ebdca28e9c488adc4fc8b2172579a91"
+  },
+  "codebook.pdf": {
+    "url": "https://raw.githubusercontent.com/SALT-NLP/workbank/6845ff511612c930419d25f300d9580290659003/codebook.pdf",
+    "sha256_locally_observed": "48b3cc6ca0697f031e581276877bd25b6cb560c74776d50817582f035a045b7d"
+  },
+  "paper.pdf": {
+    "url": "https://arxiv.org/pdf/2611.09902v1",
+    "sha256_locally_observed": "83a4b30f78adfc86d9519156b7c48c87922ea8a8c635334e71ea2f20e38fc323"
+  }
+}

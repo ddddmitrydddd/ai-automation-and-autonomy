@@ -1,0 +1,7 @@
+IDs, unique statements, occupations, cells: 941 940 353 19761
+Repeated wording, occupation codes: ['11-3021.00', '15-1221.00']
+1p_api full / statement-averaged / median automation / mean autonomy -0.2837475408688678 -0.28315217953972643 93.83 2.3998572946713224
+claude_ai full / statement-averaged / median automation / mean autonomy 0.21765878940097017 0.21831726435228274 53.81857142857143 2.9633429482313645
+claude_code full / statement-averaged / median automation / mean autonomy 0.11494413535317156 0.11501332709397913 76.31428571428572 3.1936450584484595
+r2 improvements / total 60 60
+mae improvements / total 60 60
