@@ -1,0 +1,19 @@
+{
+  "all_fixed_tasks": 941,
+  "all_fixed_soc": 353,
+  "workbank_fixed_tasks": 229,
+  "non_wb_fixed_tasks": 710,
+  "wb_single_expert_fixed_tasks": 2,
+  "strict_mode_tasks": 88,
+  "n_bootstrap": 1200,
+  "all_panel_rows": 54218,
+  "months": [
+    "2026-04-01",
+    "2026-05-01",
+    "2026-06-01",
+    "2026-07-01",
+    "2026-08-01",
+    "2026-09-01",
+    "2026-10-01"
+  ]
+}

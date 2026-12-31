@@ -1,0 +1,23 @@
+{
+  "1p_api": {
+    "sha256": "2896100089f7f78dd4f2f4ffc98fac3c3e8b4ea988aa30b4c559af4a1aa18ba8",
+    "rows": 1006430,
+    "task_metric_rows": 219906,
+    "rejected_rows": 0,
+    "rejected_ids": 0
+  },
+  "claude_code": {
+    "sha256": "68ef66877138395db8b62722a9311e13d830baa28bb45790d9f2e7ed6810f7c7",
+    "rows": 620255,
+    "task_metric_rows": 158159,
+    "rejected_rows": 0,
+    "rejected_ids": 0
+  },
+  "claude_ai": {
+    "sha256": "ed3f25026ca2d7664eb33d19bfb4e2385cb35cdb93e71da417ab48981eaa3e2f",
+    "rows": 15168807,
+    "task_metric_rows": 242391,
+    "rejected_rows": 0,
+    "rejected_ids": 0
+  }
+}
