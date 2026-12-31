@@ -1,0 +1,49 @@
+{
+  "fixed_tasks": 941,
+  "fixed_occupations": 353,
+  "complete_occupations": 339,
+  "complete_tasks": 881,
+  "complete_major_groups": 21,
+  "occupations_missing_any": [
+    "11-2032.00",
+    "13-1082.00",
+    "13-2051.00",
+    "13-2054.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.06",
+    "15-1299.07",
+    "15-2051.00",
+    "17-3028.00",
+    "19-4044.00",
+    "29-1212.00",
+    "39-1014.00",
+    "41-3091.00"
+  ],
+  "feature_missing_counts": {
+    "decision_freedom": 14,
+    "self_directed_goals": 14,
+    "error_consequence": 14,
+    "decision_impact": 14,
+    "teamwork": 14,
+    "repetition": 14,
+    "existing_automation": 14,
+    "computer_work": 14,
+    "decision_problem_solving": 14
+  },
+  "sources": {
+    "Work Context.txt": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/Work%20Context.txt",
+      "sha256_locally_observed": "d52948bc8457192a56fbf40f96168dcbfcbb3a7bdd1c22b097ab02e833dea190",
+      "scale": "CX",
+      "source_rows": 297676
+    },
+    "Work Activities.txt": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_30_2_text/Work%20Activities.txt",
+      "sha256_locally_observed": "c360f09974150f9e6553795c7f739178320967b56b6488a063f14068d4d8522e",
+      "scale": "IM",
+      "source_rows": 73308
+    }
+  },
+  "incumbent_only_complete_occupations": 227
+}

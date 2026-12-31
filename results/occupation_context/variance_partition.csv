@@ -1,0 +1,7 @@
+source,outcome,n_tasks,n_soc,within_occupation_variance_fraction
+1p_api,collaboration_bucket_automation_pct,941,353,0.5201386566099563
+1p_api,ai_autonomy_mean,941,353,0.525050909296894
+claude_ai,collaboration_bucket_automation_pct,941,353,0.47062856201893966
+claude_ai,ai_autonomy_mean,941,353,0.5172502723346685
+claude_code,collaboration_bucket_automation_pct,941,353,0.4977563321603814
+claude_code,ai_autonomy_mean,941,353,0.44504352960196203

@@ -1,0 +1,13 @@
+feature,source,outcome,n,partial_rank_corr
+repetition,claude_ai,automation_claude_ai,339,0.17738373897290924
+repetition,claude_ai,autonomy_claude_ai,339,0.053287359444737815
+repetition,claude_code,automation_claude_code,339,0.17316760500404302
+repetition,claude_code,autonomy_claude_code,339,0.06301787557089213
+repetition,1p_api,automation_1p_api,339,0.11735574740797898
+repetition,1p_api,autonomy_1p_api,339,0.06914125667159929
+decision_freedom,claude_ai,automation_claude_ai,339,-0.09646107118891513
+decision_freedom,claude_ai,autonomy_claude_ai,339,-0.041313908199327405
+decision_freedom,claude_code,automation_claude_code,339,-0.046551481577488625
+decision_freedom,claude_code,autonomy_claude_code,339,-0.028347305734938714
+decision_freedom,1p_api,automation_1p_api,339,-0.045952388547181915
+decision_freedom,1p_api,autonomy_1p_api,339,0.016077901462109922
