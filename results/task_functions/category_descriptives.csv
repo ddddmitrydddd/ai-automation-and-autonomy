@@ -1,0 +1,391 @@
+level,weighting,source,category,category_name,n_tasks,n_soc,fractional_weight,mean_automation,mean_autonomy
+domain,unique_categories,1p_api,4.A.1,Information Input,102,80,79.0,94.20748342374925,2.391729957805907
+domain,unique_categories,1p_api,4.A.2,Mental Processes,469,235,408.6666666666667,91.43460964810068,2.4097553017944535
+domain,unique_categories,1p_api,4.A.3,Work Output,285,177,239.66666666666669,93.83244983111464,2.4823365785813625
+domain,unique_categories,1p_api,4.A.4,Interacting With Others,245,175,213.66666666666669,84.2472732337865,2.2914151994651215
+domain,unique_categories,claude_ai,4.A.1,Information Input,102,80,79.0,67.36077154912599,2.9402682338758295
+domain,unique_categories,claude_ai,4.A.2,Mental Processes,469,235,408.6666666666667,51.79165054765788,3.0124114425541832
+domain,unique_categories,claude_ai,4.A.3,Work Output,285,177,239.66666666666669,66.52605901053049,3.117859129743691
+domain,unique_categories,claude_ai,4.A.4,Interacting With Others,245,175,213.66666666666669,51.99188767550702,2.7047058168041005
+domain,unique_categories,claude_code,4.A.1,Information Input,102,80,79.0,80.10776974080773,3.138251959011453
+domain,unique_categories,claude_code,4.A.2,Mental Processes,469,235,408.6666666666667,73.52318340713121,3.2589064320671173
+domain,unique_categories,claude_code,4.A.3,Work Output,285,177,239.66666666666669,82.20847109080071,3.3612666401748457
+domain,unique_categories,claude_code,4.A.4,Interacting With Others,245,175,213.66666666666669,60.85979162023623,2.9012859371517714
+domain,dwa_weighted,1p_api,4.A.1,Information Input,102,80,79.33333333333333,94.19669867947178,2.3937725090036013
+domain,dwa_weighted,1p_api,4.A.2,Mental Processes,469,235,408.58333333333337,91.4242178258209,2.4102395035109696
+domain,dwa_weighted,1p_api,4.A.3,Work Output,285,177,239.66666666666666,93.83372938605207,2.482350486787204
+domain,dwa_weighted,1p_api,4.A.4,Interacting With Others,245,175,213.41666666666669,84.25699001506108,2.2896028337145085
+domain,dwa_weighted,claude_ai,4.A.1,Information Input,102,80,79.33333333333333,67.4944417767107,2.941200480192077
+domain,dwa_weighted,claude_ai,4.A.2,Mental Processes,469,235,408.58333333333337,51.76985985256839,3.0125150782319863
+domain,dwa_weighted,claude_ai,4.A.3,Work Output,285,177,239.66666666666666,66.5430757003775,3.1177548181998813
+domain,dwa_weighted,claude_ai,4.A.4,Interacting With Others,245,175,213.41666666666669,51.94072404752607,2.704030233725665
+domain,dwa_weighted,claude_code,4.A.1,Information Input,102,80,79.33333333333333,80.16898559423771,3.14108643457383
+domain,dwa_weighted,claude_code,4.A.2,Mental Processes,469,235,408.58333333333337,73.51040499985432,3.2588837737828147
+domain,dwa_weighted,claude_code,4.A.3,Work Output,285,177,239.66666666666666,82.20755811643156,3.361499105901053
+domain,dwa_weighted,claude_code,4.A.4,Interacting With Others,245,175,213.41666666666669,60.83740670497014,2.8997841245049365
+domain,pure_only,1p_api,4.A.1,Information Input,57,49,57.0,94.56771929824562,2.392055137844611
+domain,pure_only,1p_api,4.A.2,Mental Processes,350,201,350.0,91.47520408163265,2.398926530612245
+domain,pure_only,1p_api,4.A.3,Work Output,196,141,196.0,94.20946064139942,2.471100583090379
+domain,pure_only,1p_api,4.A.4,Interacting With Others,184,140,184.0,83.30103260869565,2.265683229813664
+domain,pure_only,claude_ai,4.A.1,Information Input,57,49,57.0,70.11839598997493,2.935714285714286
+domain,pure_only,claude_ai,4.A.2,Mental Processes,350,201,350.0,51.17575510204082,3.0040489795918366
+domain,pure_only,claude_ai,4.A.3,Work Output,196,141,196.0,67.83654518950436,3.1232215743440235
+domain,pure_only,claude_ai,4.A.4,Interacting With Others,184,140,184.0,51.38260093167702,2.664844720496894
+domain,pure_only,claude_code,4.A.1,Information Input,57,49,57.0,80.98187969924814,3.1112280701754385
+domain,pure_only,claude_code,4.A.2,Mental Processes,350,201,350.0,73.30606530612245,3.2427102040816322
+domain,pure_only,claude_code,4.A.3,Work Output,196,141,196.0,83.02486151603497,3.3524125364431487
+domain,pure_only,claude_code,4.A.4,Interacting With Others,184,140,184.0,59.47146739130435,2.8468400621118013
+group,unique_categories,1p_api,4.A.1.a,Looking for and Receiving Job-Related Information,75,63,55.16666666666667,94.33822615451012,2.342671558049201
+group,unique_categories,1p_api,4.A.1.b,Identifying and Evaluating Job-Relevant Information,31,28,23.833333333333332,93.90454545454546,2.510559440559441
+group,unique_categories,1p_api,4.A.2.a,Information and Data Processing,250,163,208.66666666666666,94.32826677316295,2.2117971246006394
+group,unique_categories,1p_api,4.A.2.b,Reasoning and Decision Making,238,138,200.66666666666669,88.41632415756999,2.6159480303749403
+group,unique_categories,1p_api,4.A.3.a,Performing Physical and Manual Work Activities,1,1,0.3333333333333333,82.71714285714286,2.814285714285714
+group,unique_categories,1p_api,4.A.3.b,Performing Complex and Technical Activities,284,176,239.16666666666666,93.84669288203087,2.4815619711299157
+group,unique_categories,1p_api,4.A.4.a,Communicating and Interacting,98,80,84.33333333333333,90.68513269339357,2.178819875776398
+group,unique_categories,1p_api,4.A.4.b,"Coordinating, Developing, Managing, and Advising",133,103,113.0,77.7358343868521,2.3737568478718925
+group,unique_categories,1p_api,4.A.4.c,Administering,20,16,15.833333333333332,96.36335338345866,2.2929323308270684
+group,unique_categories,claude_ai,4.A.1.a,Looking for and Receiving Job-Related Information,75,63,55.16666666666667,67.14531722054379,2.8818472162278805
+group,unique_categories,claude_ai,4.A.1.b,Identifying and Evaluating Job-Relevant Information,31,28,23.833333333333332,68.22676323676325,3.0782017982017984
+group,unique_categories,claude_ai,4.A.2.a,Information and Data Processing,250,163,208.66666666666666,53.430791875855775,2.9495207667731633
+group,unique_categories,claude_ai,4.A.2.b,Reasoning and Decision Making,238,138,200.66666666666669,50.0729615567157,3.0775367821547217
+group,unique_categories,claude_ai,4.A.3.a,Performing Physical and Manual Work Activities,1,1,0.3333333333333333,41.79571428571428,3.125714285714285
+group,unique_categories,claude_ai,4.A.3.b,Performing Complex and Technical Activities,284,176,239.16666666666666,66.56219910403186,3.117826779492285
+group,unique_categories,claude_ai,4.A.4.a,Communicating and Interacting,98,80,84.33333333333333,58.67609260304913,2.613557312252965
+group,unique_categories,claude_ai,4.A.4.b,"Coordinating, Developing, Managing, and Advising",133,103,113.0,43.527783396544464,2.7545006321112515
+group,unique_categories,claude_ai,4.A.4.c,Administering,20,16,15.833333333333332,76.55993984962407,2.8259097744360906
+group,unique_categories,claude_code,4.A.1.a,Looking for and Receiving Job-Related Information,75,63,55.16666666666667,80.32838152783773,3.0672421234354763
+group,unique_categories,claude_code,4.A.1.b,Identifying and Evaluating Job-Relevant Information,31,28,23.833333333333332,79.78130869130868,3.3071928071928074
+group,unique_categories,claude_code,4.A.2.a,Information and Data Processing,250,163,208.66666666666666,77.14415791875855,3.1082199908717483
+group,unique_categories,claude_code,4.A.2.b,Reasoning and Decision Making,238,138,200.66666666666669,69.72647009966776,3.4156976744186047
+group,unique_categories,claude_code,4.A.3.a,Performing Physical and Manual Work Activities,1,1,0.3333333333333333,72.23428571428572,3.705714285714286
+group,unique_categories,claude_code,4.A.3.b,Performing Complex and Technical Activities,284,176,239.16666666666666,82.22101841712295,3.360515679442509
+group,unique_categories,claude_code,4.A.4.a,Communicating and Interacting,98,80,84.33333333333333,69.7140542066629,2.7134189723320157
+group,unique_categories,claude_code,4.A.4.b,"Coordinating, Developing, Managing, and Advising",133,103,113.0,50.63781289506953,3.0305857564264644
+group,unique_categories,claude_code,4.A.4.c,Administering,20,16,15.833333333333332,86.48428571428572,2.9648872180451127
+group,dwa_weighted,1p_api,4.A.1.a,Looking for and Receiving Job-Related Information,75,63,55.5,94.32215787215787,2.3436207636207635
+group,dwa_weighted,1p_api,4.A.1.b,Identifying and Evaluating Job-Relevant Information,31,28,23.833333333333332,93.90454545454546,2.510559440559441
+group,dwa_weighted,1p_api,4.A.2.a,Information and Data Processing,250,163,208.33333333333334,94.33306628571428,2.210428571428571
+group,dwa_weighted,1p_api,4.A.2.b,Reasoning and Decision Making,238,138,200.25,88.39795018132095,2.618116045419417
+group,dwa_weighted,1p_api,4.A.3.a,Performing Physical and Manual Work Activities,1,1,0.3333333333333333,82.71714285714286,2.814285714285714
+group,dwa_weighted,1p_api,4.A.3.b,Performing Complex and Technical Activities,284,176,239.33333333333334,93.84921209709509,2.4818881814564264
+group,dwa_weighted,1p_api,4.A.4.a,Communicating and Interacting,98,80,84.33333333333334,90.68308865047995,2.1764765669113495
+group,dwa_weighted,1p_api,4.A.4.b,"Coordinating, Developing, Managing, and Advising",133,103,113.08333333333333,77.7480913780398,2.3737014422570804
+group,dwa_weighted,1p_api,4.A.4.c,Administering,20,16,16.0,96.38909226190475,2.291488095238096
+group,dwa_weighted,claude_ai,4.A.1.a,Looking for and Receiving Job-Related Information,75,63,55.5,67.17996138996138,2.882368082368082
+group,dwa_weighted,claude_ai,4.A.1.b,Identifying and Evaluating Job-Relevant Information,31,28,23.833333333333332,68.22676323676325,3.0782017982017984
+group,dwa_weighted,claude_ai,4.A.2.a,Information and Data Processing,250,163,208.33333333333334,53.407014857142855,2.949187428571428
+group,dwa_weighted,claude_ai,4.A.2.b,Reasoning and Decision Making,238,138,200.25,50.06661910706854,3.0783990250282387
+group,dwa_weighted,claude_ai,4.A.3.a,Performing Physical and Manual Work Activities,1,1,0.3333333333333333,41.79571428571428,3.125714285714285
+group,dwa_weighted,claude_ai,4.A.3.b,Performing Complex and Technical Activities,284,176,239.33333333333334,66.5775427775567,3.1177437325905295
+group,dwa_weighted,claude_ai,4.A.4.a,Communicating and Interacting,98,80,84.33333333333334,58.56399774138903,2.612902315076228
+group,dwa_weighted,claude_ai,4.A.4.b,"Coordinating, Developing, Managing, and Advising",133,103,113.08333333333333,43.531971786503846,2.754775239498895
+group,dwa_weighted,claude_ai,4.A.4.c,Administering,20,16,16.0,76.46116071428571,2.8256994047619046
+group,dwa_weighted,claude_code,4.A.1.a,Looking for and Receiving Job-Related Information,75,63,55.5,80.33546546546548,3.06975546975547
+group,dwa_weighted,claude_code,4.A.1.b,Identifying and Evaluating Job-Relevant Information,31,28,23.833333333333332,79.78130869130868,3.3071928071928074
+group,dwa_weighted,claude_code,4.A.2.a,Information and Data Processing,250,163,208.33333333333334,77.14282514285713,3.1070399999999996
+group,dwa_weighted,claude_code,4.A.2.b,Reasoning and Decision Making,238,138,200.25,69.73135782652635,3.416856905059152
+group,dwa_weighted,claude_code,4.A.3.a,Performing Physical and Manual Work Activities,1,1,0.3333333333333333,72.23428571428572,3.705714285714286
+group,dwa_weighted,claude_code,4.A.3.b,Performing Complex and Technical Activities,284,176,239.33333333333334,82.22144846796658,3.361019697572622
+group,dwa_weighted,claude_code,4.A.4.a,Communicating and Interacting,98,80,84.33333333333334,69.60816770186335,2.711761716544325
+group,dwa_weighted,claude_code,4.A.4.b,"Coordinating, Developing, Managing, and Advising",133,103,113.08333333333333,50.65806821770713,3.0308716707021794
+group,dwa_weighted,claude_code,4.A.4.c,Administering,20,16,16.0,86.55278273809525,2.964330357142857
+group,pure_only,1p_api,4.A.1.a,Looking for and Receiving Job-Related Information,37,34,37.0,94.54559845559845,2.319189189189189
+group,pure_only,1p_api,4.A.1.b,Identifying and Evaluating Job-Relevant Information,17,16,17.0,94.58655462184873,2.4876470588235295
+group,pure_only,1p_api,4.A.2.a,Information and Data Processing,170,123,170.0,94.36266386554621,2.1896386554621845
+group,pure_only,1p_api,4.A.2.b,Reasoning and Decision Making,165,113,165.0,88.19562770562771,2.61187012987013
+group,pure_only,1p_api,4.A.3.b,Performing Complex and Technical Activities,196,141,196.0,94.20946064139942,2.471100583090379
+group,pure_only,1p_api,4.A.4.a,Communicating and Interacting,71,58,71.0,91.19255533199197,2.137565392354125
+group,pure_only,1p_api,4.A.4.b,"Coordinating, Developing, Managing, and Advising",95,79,95.0,76.0193082706767,2.3547368421052632
+group,pure_only,1p_api,4.A.4.c,Administering,12,9,12.0,96.2479761904762,2.2738095238095237
+group,pure_only,claude_ai,4.A.1.a,Looking for and Receiving Job-Related Information,37,34,37.0,68.93610038610039,2.8527027027027025
+group,pure_only,claude_ai,4.A.1.b,Identifying and Evaluating Job-Relevant Information,17,16,17.0,71.09252100840337,3.0975630252100843
+group,pure_only,claude_ai,4.A.2.a,Information and Data Processing,170,123,170.0,52.832588235294125,2.934067226890756
+group,pure_only,claude_ai,4.A.2.b,Reasoning and Decision Making,165,113,165.0,49.65934199134198,3.0755930735930734
+group,pure_only,claude_ai,4.A.3.b,Performing Complex and Technical Activities,196,141,196.0,67.83654518950436,3.1232215743440235
+group,pure_only,claude_ai,4.A.4.a,Communicating and Interacting,71,58,71.0,59.77535211267606,2.5759758551307854
+group,pure_only,claude_ai,4.A.4.b,"Coordinating, Developing, Managing, and Advising",95,79,95.0,42.51127819548873,2.7239248120300754
+group,pure_only,claude_ai,4.A.4.c,Administering,12,9,12.0,77.33333333333333,2.739404761904762
+group,pure_only,claude_code,4.A.1.a,Looking for and Receiving Job-Related Information,37,34,37.0,80.84552123552126,3.0062548262548265
+group,pure_only,claude_code,4.A.1.b,Identifying and Evaluating Job-Relevant Information,17,16,17.0,80.59680672268908,3.2877310924369745
+group,pure_only,claude_code,4.A.2.a,Information and Data Processing,170,123,170.0,77.21826050420168,3.078512605042017
+group,pure_only,claude_code,4.A.2.b,Reasoning and Decision Making,165,113,165.0,69.3829264069264,3.413852813852815
+group,pure_only,claude_code,4.A.3.b,Performing Complex and Technical Activities,196,141,196.0,83.02486151603497,3.3524125364431487
+group,pure_only,claude_code,4.A.4.a,Communicating and Interacting,71,58,71.0,70.73778672032192,2.6539839034205226
+group,pure_only,claude_code,4.A.4.b,"Coordinating, Developing, Managing, and Advising",95,79,95.0,48.47384962406016,2.9858496240601498
+group,pure_only,claude_code,4.A.4.c,Administering,12,9,12.0,86.2579761904762,2.8585714285714285
+Element ID,unique_categories,1p_api,4.A.1.a.1,Getting Information,57,52,43.5,93.34504652435686,2.3689764641488784
+Element ID,unique_categories,1p_api,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",18,16,11.666666666666666,98.04136734693877,2.2445918367346938
+Element ID,unique_categories,1p_api,4.A.1.b.1,"Identifying Objects, Actions, and Events",4,4,4.0,95.2875,2.5571428571428574
+Element ID,unique_categories,1p_api,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",20,17,14.333333333333332,94.73674418604652,2.6157807308970105
+Element ID,unique_categories,1p_api,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",7,7,5.5,90.72999999999999,2.202467532467533
+Element ID,unique_categories,1p_api,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",42,39,31.833333333333332,92.52993268511591,2.1309798055347797
+Element ID,unique_categories,1p_api,4.A.2.a.2,Processing Information,54,42,41.25,96.09243867243867,1.9949119769119765
+Element ID,unique_categories,1p_api,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,18,17,13.666666666666666,84.39550522648084,2.002665505226481
+Element ID,unique_categories,1p_api,4.A.2.a.4,Analyzing Data or Information,147,100,122.08333333333334,95.30334666016574,2.3288473915163332
+Element ID,unique_categories,1p_api,4.A.2.b.1,Making Decisions and Solving Problems,57,46,42.0,88.8897052154195,2.3339852607709752
+Element ID,unique_categories,1p_api,4.A.2.b.2,Thinking Creatively,153,99,126.0,87.61074640967497,2.7259486016628873
+Element ID,unique_categories,1p_api,4.A.2.b.3,Updating and Using Relevant Knowledge,5,5,3.25,90.71142857142856,2.4895604395604396
+Element ID,unique_categories,1p_api,4.A.2.b.4,Developing Objectives and Strategies,18,16,11.5,88.14621118012424,2.670434782608696
+Element ID,unique_categories,1p_api,4.A.2.b.5,Scheduling Work and Activities,6,5,5.5,94.86,2.340909090909091
+Element ID,unique_categories,1p_api,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",13,10,12.0,91.70601190476191,2.5747023809523806
+Element ID,unique_categories,1p_api,4.A.3.a.2,Handling and Moving Objects,1,1,0.3333333333333333,82.71714285714286,2.814285714285714
+Element ID,unique_categories,1p_api,4.A.3.b.1,Working with Computers,95,53,75.33333333333334,94.95727876106196,2.555894437420986
+Element ID,unique_categories,1p_api,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,2,2,1.0,97.46857142857144,2.9764285714285714
+Element ID,unique_categories,1p_api,4.A.3.b.6,Documenting/Recording Information,190,150,162.83333333333331,93.3075610469367,2.4445708436905984
+Element ID,unique_categories,1p_api,4.A.4.a.1,Interpreting the Meaning of Information for Others,26,23,19.333333333333332,85.37374384236455,2.030344827586207
+Element ID,unique_categories,1p_api,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",33,31,25.833333333333332,91.64970506912442,2.319235023041475
+Element ID,unique_categories,1p_api,4.A.4.a.3,Communicating with People Outside the Organization,15,14,14.0,93.69908163265305,2.182755102040816
+Element ID,unique_categories,1p_api,4.A.4.a.5,Assisting and Caring for Others,3,3,2.0,95.28464285714287,2.1592857142857143
+Element ID,unique_categories,1p_api,4.A.4.a.6,Selling or Influencing Others,9,9,6.833333333333333,96.26703832752615,2.1982229965156797
+Element ID,unique_categories,1p_api,4.A.4.a.7,Resolving Conflicts and Negotiating with Others,1,1,0.5,91.29,2.6885714285714286
+Element ID,unique_categories,1p_api,4.A.4.a.8,Performing for or Working Directly with the Public,20,19,16.0,89.96477678571429,2.105089285714286
+Element ID,unique_categories,1p_api,4.A.4.b.3,Training and Teaching Others,17,15,14.5,58.23477832512315,2.1709359605911334
+Element ID,unique_categories,1p_api,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",10,10,5.166666666666666,87.07921658986176,2.535391705069125
+Element ID,unique_categories,1p_api,4.A.4.b.5,Coaching and Developing Others,3,3,2.5,81.53171428571429,2.171142857142857
+Element ID,unique_categories,1p_api,4.A.4.b.6,Providing Consultation and Advice to Others,108,84,90.75,80.20968647514103,2.4026170798898074
+Element ID,unique_categories,1p_api,4.A.4.c.1,Performing Administrative Activities,18,14,14.666666666666666,96.3561038961039,2.290081168831169
+Element ID,unique_categories,1p_api,4.A.4.c.3,Monitoring and Controlling Resources,3,3,1.3333333333333333,96.75196428571427,2.306964285714286
+Element ID,unique_categories,claude_ai,4.A.1.a.1,Getting Information,57,52,43.5,62.54755336617406,2.8632512315270935
+Element ID,unique_categories,claude_ai,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",18,16,11.666666666666666,84.28840816326532,2.9511836734693873
+Element ID,unique_categories,claude_ai,4.A.1.b.1,"Identifying Objects, Actions, and Events",4,4,4.0,62.337500000000006,3.246785714285715
+Element ID,unique_categories,claude_ai,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",20,17,14.333333333333332,77.22760797342194,3.169601328903655
+Element ID,unique_categories,claude_ai,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",7,7,5.5,49.05311688311689,2.7174025974025975
+Element ID,unique_categories,claude_ai,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",42,39,31.833333333333332,46.52066566940912,2.9047569184741957
+Element ID,unique_categories,claude_ai,4.A.2.a.2,Processing Information,54,42,41.25,64.54967388167388,2.9551428571428575
+Element ID,unique_categories,claude_ai,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,18,17,13.666666666666666,43.0106968641115,2.876219512195122
+Element ID,unique_categories,claude_ai,4.A.2.a.4,Analyzing Data or Information,147,100,122.08333333333334,52.596083861530964,2.9671428571428575
+Element ID,unique_categories,claude_ai,4.A.2.b.1,Making Decisions and Solving Problems,57,46,42.0,50.08756235827663,2.834234693877551
+Element ID,unique_categories,claude_ai,4.A.2.b.2,Thinking Creatively,153,99,126.0,48.16111300075586,3.178308767951625
+Element ID,unique_categories,claude_ai,4.A.2.b.3,Updating and Using Relevant Knowledge,5,5,3.25,43.29516483516483,3.0251648351648353
+Element ID,unique_categories,claude_ai,4.A.2.b.4,Developing Objectives and Strategies,18,16,11.5,55.914720496894404,3.089937888198758
+Element ID,unique_categories,claude_ai,4.A.2.b.5,Scheduling Work and Activities,6,5,5.5,80.84389610389609,2.8212987012987014
+Element ID,unique_categories,claude_ai,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",13,10,12.0,52.39666666666667,2.9966071428571426
+Element ID,unique_categories,claude_ai,4.A.3.a.2,Handling and Moving Objects,1,1,0.3333333333333333,41.79571428571428,3.125714285714285
+Element ID,unique_categories,claude_ai,4.A.3.b.1,Working with Computers,95,53,75.33333333333334,78.07983565107459,3.0617699115044252
+Element ID,unique_categories,claude_ai,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,2,2,1.0,94.71357142857144,2.8428571428571425
+Element ID,unique_categories,claude_ai,4.A.3.b.6,Documenting/Recording Information,190,150,162.83333333333331,61.07421114197982,3.1456733440561484
+Element ID,unique_categories,claude_ai,4.A.4.a.1,Interpreting the Meaning of Information for Others,26,23,19.333333333333332,41.274433497536954,2.543817733990148
+Element ID,unique_categories,claude_ai,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",33,31,25.833333333333332,66.40821198156681,2.642294930875576
+Element ID,unique_categories,claude_ai,4.A.4.a.3,Communicating with People Outside the Organization,15,14,14.0,62.66428571428572,2.561326530612245
+Element ID,unique_categories,claude_ai,4.A.4.a.5,Assisting and Caring for Others,3,3,2.0,70.70499999999998,2.565357142857143
+Element ID,unique_categories,claude_ai,4.A.4.a.6,Selling or Influencing Others,9,9,6.833333333333333,64.78822299651569,3.0398954703832755
+Element ID,unique_categories,claude_ai,4.A.4.a.7,Resolving Conflicts and Negotiating with Others,1,1,0.5,59.98428571428571,3.1157142857142857
+Element ID,unique_categories,claude_ai,4.A.4.a.8,Performing for or Working Directly with the Public,20,19,16.0,59.27540178571429,2.5088392857142856
+Element ID,unique_categories,claude_ai,4.A.4.b.3,Training and Teaching Others,17,15,14.5,31.244876847290644,2.6259605911330053
+Element ID,unique_categories,claude_ai,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",10,10,5.166666666666666,52.525069124423965,3.0374654377880184
+Element ID,unique_categories,claude_ai,4.A.4.b.5,Coaching and Developing Others,3,3,2.5,39.61742857142856,2.6914285714285717
+Element ID,unique_categories,claude_ai,4.A.4.b.6,Providing Consultation and Advice to Others,108,84,90.75,45.09527744982291,2.7606467270103634
+Element ID,unique_categories,claude_ai,4.A.4.c.1,Performing Administrative Activities,18,14,14.666666666666666,77.0503896103896,2.8082305194805195
+Element ID,unique_categories,claude_ai,4.A.4.c.3,Monitoring and Controlling Resources,3,3,1.3333333333333333,69.97964285714286,3.017857142857143
+Element ID,unique_categories,claude_code,4.A.1.a.1,Getting Information,57,52,43.5,76.86390257252326,3.0481280788177343
+Element ID,unique_categories,claude_code,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",18,16,11.666666666666666,93.2459387755102,3.1385102040816326
+Element ID,unique_categories,claude_code,4.A.1.b.1,"Identifying Objects, Actions, and Events",4,4,4.0,78.57214285714286,3.4417857142857144
+Element ID,unique_categories,claude_code,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",20,17,14.333333333333332,88.09945182724252,3.3828737541528238
+Element ID,unique_categories,claude_code,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",7,7,5.5,58.98311688311688,3.0120779220779217
+Element ID,unique_categories,claude_code,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",42,39,31.833333333333332,74.15135377711294,2.9146073298429322
+Element ID,unique_categories,claude_code,4.A.2.a.2,Processing Information,54,42,41.25,85.9138556998557,2.885572871572872
+Element ID,unique_categories,claude_code,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,18,17,13.666666666666666,70.14440766550524,2.9292682926829268
+Element ID,unique_categories,claude_code,4.A.2.a.4,Analyzing Data or Information,147,100,122.08333333333334,75.70764797659677,3.252855192588981
+Element ID,unique_categories,claude_code,4.A.2.b.1,Making Decisions and Solving Problems,57,46,42.0,68.20125283446711,3.1510260770975056
+Element ID,unique_categories,claude_code,4.A.2.b.2,Thinking Creatively,153,99,126.0,67.41407407407407,3.5344009826152685
+Element ID,unique_categories,claude_code,4.A.2.b.3,Updating and Using Relevant Knowledge,5,5,3.25,72.97175824175824,3.389340659340659
+Element ID,unique_categories,claude_code,4.A.2.b.4,Developing Objectives and Strategies,18,16,11.5,77.40335403726708,3.405962732919254
+Element ID,unique_categories,claude_code,4.A.2.b.5,Scheduling Work and Activities,6,5,5.5,88.64922077922078,3.062207792207792
+Element ID,unique_categories,claude_code,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",13,10,12.0,82.71351190476192,3.2920238095238097
+Element ID,unique_categories,claude_code,4.A.3.a.2,Handling and Moving Objects,1,1,0.3333333333333333,72.23428571428572,3.705714285714286
+Element ID,unique_categories,claude_code,4.A.3.b.1,Working with Computers,95,53,75.33333333333334,87.65055941845763,3.317683312262958
+Element ID,unique_categories,claude_code,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,2,2,1.0,95.73357142857142,3.201428571428571
+Element ID,unique_categories,claude_code,4.A.3.b.6,Documenting/Recording Information,190,150,162.83333333333331,79.6211361310133,3.3820046790466454
+Element ID,unique_categories,claude_code,4.A.4.a.1,Interpreting the Meaning of Information for Others,26,23,19.333333333333332,51.30711822660099,2.5531403940886697
+Element ID,unique_categories,claude_code,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",33,31,25.833333333333332,79.48603686635944,2.7892626728110597
+Element ID,unique_categories,claude_code,4.A.4.a.3,Communicating with People Outside the Organization,15,14,14.0,71.94239795918368,2.60530612244898
+Element ID,unique_categories,claude_code,4.A.4.a.5,Assisting and Caring for Others,3,3,2.0,86.04214285714285,2.6410714285714283
+Element ID,unique_categories,claude_code,4.A.4.a.6,Selling or Influencing Others,9,9,6.833333333333333,85.91076655052265,3.373484320557491
+Element ID,unique_categories,claude_code,4.A.4.a.7,Resolving Conflicts and Negotiating with Others,1,1,0.5,78.14285714285714,3.5585714285714287
+Element ID,unique_categories,claude_code,4.A.4.a.8,Performing for or Working Directly with the Public,20,19,16.0,64.69821428571427,2.5823660714285714
+Element ID,unique_categories,claude_code,4.A.4.b.3,Training and Teaching Others,17,15,14.5,33.046305418719214,2.8228078817733993
+Element ID,unique_categories,claude_code,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",10,10,5.166666666666666,71.70880184331799,3.374423963133641
+Element ID,unique_categories,claude_code,4.A.4.b.5,Coaching and Developing Others,3,3,2.5,45.40657142857143,2.927142857142857
+Element ID,unique_categories,claude_code,4.A.4.b.6,Providing Consultation and Advice to Others,108,84,90.75,52.39588482224846,3.046943460579824
+Element ID,unique_categories,claude_code,4.A.4.c.1,Performing Administrative Activities,18,14,14.666666666666666,86.29978896103898,2.946542207792208
+Element ID,unique_categories,claude_code,4.A.4.c.3,Monitoring and Controlling Resources,3,3,1.3333333333333333,89.33571428571427,3.1599999999999997
+Element ID,dwa_weighted,1p_api,4.A.1.a.1,Getting Information,57,52,43.83333333333333,93.32499185225421,2.369603476371538
+Element ID,dwa_weighted,1p_api,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",18,16,11.666666666666666,98.06865306122448,2.246
+Element ID,dwa_weighted,1p_api,4.A.1.b.1,"Identifying Objects, Actions, and Events",4,4,4.0,95.2875,2.5571428571428574
+Element ID,dwa_weighted,1p_api,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",20,17,14.333333333333332,94.73674418604652,2.6157807308970105
+Element ID,dwa_weighted,1p_api,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",7,7,5.5,90.72999999999999,2.202467532467533
+Element ID,dwa_weighted,1p_api,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",42,39,31.33333333333333,92.48145136778116,2.129316109422493
+Element ID,dwa_weighted,1p_api,4.A.2.a.2,Processing Information,54,42,41.24999999999999,96.08732467532468,1.997209235209235
+Element ID,dwa_weighted,1p_api,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,18,17,13.833333333333334,84.5378313253012,2.0064888123924267
+Element ID,dwa_weighted,1p_api,4.A.2.a.4,Analyzing Data or Information,147,100,121.91666666666666,95.32681769358463,2.326556976857729
+Element ID,dwa_weighted,1p_api,4.A.2.b.1,Making Decisions and Solving Problems,57,46,41.666666666666664,88.88413714285714,2.331034285714286
+Element ID,dwa_weighted,1p_api,4.A.2.b.2,Thinking Creatively,153,99,126.16666666666666,87.6296735233063,2.7272787318361957
+Element ID,dwa_weighted,1p_api,4.A.2.b.3,Updating and Using Relevant Knowledge,5,5,3.0833333333333335,90.47173745173744,2.4885328185328186
+Element ID,dwa_weighted,1p_api,4.A.2.b.4,Developing Objectives and Strategies,18,16,11.833333333333332,87.97887323943662,2.6717102615694173
+Element ID,dwa_weighted,1p_api,4.A.2.b.5,Scheduling Work and Activities,6,5,5.5,94.86,2.340909090909091
+Element ID,dwa_weighted,1p_api,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",13,10,12.0,91.70601190476191,2.5747023809523806
+Element ID,dwa_weighted,1p_api,4.A.3.a.2,Handling and Moving Objects,1,1,0.3333333333333333,82.71714285714286,2.814285714285714
+Element ID,dwa_weighted,1p_api,4.A.3.b.1,Working with Computers,95,53,75.83333333333333,94.97767346938778,2.558919937205652
+Element ID,dwa_weighted,1p_api,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,2,2,0.6666666666666666,97.46857142857141,2.976428571428572
+Element ID,dwa_weighted,1p_api,4.A.3.b.6,Documenting/Recording Information,190,150,162.83333333333331,93.30885655797633,2.4439888872642204
+Element ID,dwa_weighted,1p_api,4.A.4.a.1,Interpreting the Meaning of Information for Others,26,23,19.333333333333332,85.37374384236455,2.030344827586207
+Element ID,dwa_weighted,1p_api,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",33,31,25.666666666666664,91.62800556586272,2.313200371057514
+Element ID,dwa_weighted,1p_api,4.A.4.a.3,Communicating with People Outside the Organization,15,14,14.0,93.69908163265305,2.182755102040816
+Element ID,dwa_weighted,1p_api,4.A.4.a.5,Assisting and Caring for Others,3,3,2.0,95.28464285714287,2.1592857142857143
+Element ID,dwa_weighted,1p_api,4.A.4.a.6,Selling or Influencing Others,9,9,6.833333333333333,96.26703832752615,2.1982229965156797
+Element ID,dwa_weighted,1p_api,4.A.4.a.7,Resolving Conflicts and Negotiating with Others,1,1,0.5,91.29,2.6885714285714286
+Element ID,dwa_weighted,1p_api,4.A.4.a.8,Performing for or Working Directly with the Public,20,19,16.0,89.96477678571429,2.105089285714286
+Element ID,dwa_weighted,1p_api,4.A.4.b.3,Training and Teaching Others,17,15,14.166666666666666,58.288403361344535,2.162890756302521
+Element ID,dwa_weighted,1p_api,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",10,10,5.166666666666666,87.07921658986176,2.535391705069125
+Element ID,dwa_weighted,1p_api,4.A.4.b.5,Coaching and Developing Others,3,3,2.5,81.53171428571429,2.171142857142857
+Element ID,dwa_weighted,1p_api,4.A.4.b.6,Providing Consultation and Advice to Others,108,84,91.25,80.1372315720809,2.4028245270711026
+Element ID,dwa_weighted,1p_api,4.A.4.c.1,Performing Administrative Activities,18,14,14.666666666666666,96.3561038961039,2.290081168831169
+Element ID,dwa_weighted,1p_api,4.A.4.c.3,Monitoring and Controlling Resources,3,3,1.3333333333333333,96.75196428571427,2.306964285714286
+Element ID,dwa_weighted,claude_ai,4.A.1.a.1,Getting Information,57,52,43.83333333333333,62.42776751765346,2.8642422596414994
+Element ID,dwa_weighted,claude_ai,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",18,16,11.666666666666666,85.03463265306124,2.950469387755102
+Element ID,dwa_weighted,claude_ai,4.A.1.b.1,"Identifying Objects, Actions, and Events",4,4,4.0,62.337500000000006,3.246785714285715
+Element ID,dwa_weighted,claude_ai,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",20,17,14.333333333333332,77.22760797342194,3.169601328903655
+Element ID,dwa_weighted,claude_ai,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",7,7,5.5,49.05311688311689,2.7174025974025975
+Element ID,dwa_weighted,claude_ai,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",42,39,31.33333333333333,46.25703647416413,2.9027279635258365
+Element ID,dwa_weighted,claude_ai,4.A.2.a.2,Processing Information,54,42,41.24999999999999,64.60158152958154,2.9570533910533916
+Element ID,dwa_weighted,claude_ai,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,18,17,13.833333333333334,43.221118760757314,2.8795352839931154
+Element ID,dwa_weighted,claude_ai,4.A.2.a.4,Analyzing Data or Information,147,100,121.91666666666666,52.61271555512157,2.966369495166488
+Element ID,dwa_weighted,claude_ai,4.A.2.b.1,Making Decisions and Solving Problems,57,46,41.666666666666664,50.02287428571429,2.8319657142857144
+Element ID,dwa_weighted,claude_ai,4.A.2.b.2,Thinking Creatively,153,99,126.16666666666666,48.195153802604274,3.1787733534629177
+Element ID,dwa_weighted,claude_ai,4.A.2.b.3,Updating and Using Relevant Knowledge,5,5,3.0833333333333335,42.687953667953664,3.023899613899614
+Element ID,dwa_weighted,claude_ai,4.A.2.b.4,Developing Objectives and Strategies,18,16,11.833333333333332,55.42897384305835,3.0925754527162983
+Element ID,dwa_weighted,claude_ai,4.A.2.b.5,Scheduling Work and Activities,6,5,5.5,80.84389610389609,2.8212987012987014
+Element ID,dwa_weighted,claude_ai,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",13,10,12.0,52.39666666666667,2.9966071428571426
+Element ID,dwa_weighted,claude_ai,4.A.3.a.2,Handling and Moving Objects,1,1,0.3333333333333333,41.79571428571428,3.125714285714285
+Element ID,dwa_weighted,claude_ai,4.A.3.b.1,Working with Computers,95,53,75.83333333333333,78.17547252747255,3.0612276295133443
+Element ID,dwa_weighted,claude_ai,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,2,2,0.6666666666666666,94.71357142857144,2.842857142857143
+Element ID,dwa_weighted,claude_ai,4.A.3.b.6,Documenting/Recording Information,190,150,162.83333333333331,61.061061558707415,3.1451893551688848
+Element ID,dwa_weighted,claude_ai,4.A.4.a.1,Interpreting the Meaning of Information for Others,26,23,19.333333333333332,41.274433497536954,2.543817733990148
+Element ID,dwa_weighted,claude_ai,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",33,31,25.666666666666664,66.27649350649351,2.6381725417439705
+Element ID,dwa_weighted,claude_ai,4.A.4.a.3,Communicating with People Outside the Organization,15,14,14.0,62.66428571428572,2.561326530612245
+Element ID,dwa_weighted,claude_ai,4.A.4.a.5,Assisting and Caring for Others,3,3,2.0,70.70499999999998,2.565357142857143
+Element ID,dwa_weighted,claude_ai,4.A.4.a.6,Selling or Influencing Others,9,9,6.833333333333333,64.78822299651569,3.0398954703832755
+Element ID,dwa_weighted,claude_ai,4.A.4.a.7,Resolving Conflicts and Negotiating with Others,1,1,0.5,59.98428571428571,3.1157142857142857
+Element ID,dwa_weighted,claude_ai,4.A.4.a.8,Performing for or Working Directly with the Public,20,19,16.0,59.27540178571429,2.5088392857142856
+Element ID,dwa_weighted,claude_ai,4.A.4.b.3,Training and Teaching Others,17,15,14.166666666666666,31.14625210084034,2.6230084033613448
+Element ID,dwa_weighted,claude_ai,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",10,10,5.166666666666666,52.525069124423965,3.0374654377880184
+Element ID,dwa_weighted,claude_ai,4.A.4.b.5,Coaching and Developing Others,3,3,2.5,39.61742857142856,2.6914285714285717
+Element ID,dwa_weighted,claude_ai,4.A.4.b.6,Providing Consultation and Advice to Others,108,84,91.25,45.0529184605349,2.7609615133724725
+Element ID,dwa_weighted,claude_ai,4.A.4.c.1,Performing Administrative Activities,18,14,14.666666666666666,77.0503896103896,2.8082305194805195
+Element ID,dwa_weighted,claude_ai,4.A.4.c.3,Monitoring and Controlling Resources,3,3,1.3333333333333333,69.97964285714286,3.017857142857143
+Element ID,dwa_weighted,claude_code,4.A.1.a.1,Getting Information,57,52,43.83333333333333,76.82860401955459,3.0516838674633355
+Element ID,dwa_weighted,claude_code,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",18,16,11.666666666666666,93.51124489795917,3.13765306122449
+Element ID,dwa_weighted,claude_code,4.A.1.b.1,"Identifying Objects, Actions, and Events",4,4,4.0,78.57214285714286,3.4417857142857144
+Element ID,dwa_weighted,claude_code,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",20,17,14.333333333333332,88.09945182724252,3.3828737541528238
+Element ID,dwa_weighted,claude_code,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",7,7,5.5,58.98311688311688,3.0120779220779217
+Element ID,dwa_weighted,claude_code,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",42,39,31.33333333333333,74.07117781155017,2.909893617021277
+Element ID,dwa_weighted,claude_code,4.A.2.a.2,Processing Information,54,42,41.24999999999999,85.94321212121213,2.887333333333334
+Element ID,dwa_weighted,claude_code,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,18,17,13.833333333333334,70.29490533562823,2.9335800344234073
+Element ID,dwa_weighted,claude_code,4.A.2.a.4,Analyzing Data or Information,147,100,121.91666666666666,75.73168538228691,3.251726393906845
+Element ID,dwa_weighted,claude_code,4.A.2.b.1,Making Decisions and Solving Problems,57,46,41.666666666666664,68.11619428571429,3.1482628571428575
+Element ID,dwa_weighted,claude_code,4.A.2.b.2,Thinking Creatively,153,99,126.16666666666666,67.44660501981505,3.534940554821665
+Element ID,dwa_weighted,claude_code,4.A.2.b.3,Updating and Using Relevant Knowledge,5,5,3.0833333333333335,72.85996138996138,3.3789575289575287
+Element ID,dwa_weighted,claude_code,4.A.2.b.4,Developing Objectives and Strategies,18,16,11.833333333333332,77.00551307847084,3.4049094567404423
+Element ID,dwa_weighted,claude_code,4.A.2.b.5,Scheduling Work and Activities,6,5,5.5,88.64922077922078,3.062207792207792
+Element ID,dwa_weighted,claude_code,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",13,10,12.0,82.71351190476192,3.2920238095238097
+Element ID,dwa_weighted,claude_code,4.A.3.a.2,Handling and Moving Objects,1,1,0.3333333333333333,72.23428571428572,3.705714285714286
+Element ID,dwa_weighted,claude_code,4.A.3.b.1,Working with Computers,95,53,75.83333333333333,87.70215698587127,3.318320251177394
+Element ID,dwa_weighted,claude_code,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,2,2,0.6666666666666666,95.73357142857144,3.201428571428571
+Element ID,dwa_weighted,claude_code,4.A.3.b.6,Documenting/Recording Information,190,150,162.83333333333331,79.6136993712531,3.381558707413365
+Element ID,dwa_weighted,claude_code,4.A.4.a.1,Interpreting the Meaning of Information for Others,26,23,19.333333333333332,51.30711822660099,2.5531403940886697
+Element ID,dwa_weighted,claude_code,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",33,31,25.666666666666664,79.39377551020408,2.782810760667904
+Element ID,dwa_weighted,claude_code,4.A.4.a.3,Communicating with People Outside the Organization,15,14,14.0,71.94239795918368,2.60530612244898
+Element ID,dwa_weighted,claude_code,4.A.4.a.5,Assisting and Caring for Others,3,3,2.0,86.04214285714285,2.6410714285714283
+Element ID,dwa_weighted,claude_code,4.A.4.a.6,Selling or Influencing Others,9,9,6.833333333333333,85.91076655052265,3.373484320557491
+Element ID,dwa_weighted,claude_code,4.A.4.a.7,Resolving Conflicts and Negotiating with Others,1,1,0.5,78.14285714285714,3.5585714285714287
+Element ID,dwa_weighted,claude_code,4.A.4.a.8,Performing for or Working Directly with the Public,20,19,16.0,64.69821428571427,2.5823660714285714
+Element ID,dwa_weighted,claude_code,4.A.4.b.3,Training and Teaching Others,17,15,14.166666666666666,33.12781512605042,2.822638655462185
+Element ID,dwa_weighted,claude_code,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",10,10,5.166666666666666,71.70880184331799,3.374423963133641
+Element ID,dwa_weighted,claude_code,4.A.4.b.5,Coaching and Developing Others,3,3,2.5,45.40657142857143,2.927142857142857
+Element ID,dwa_weighted,claude_code,4.A.4.b.6,Providing Consultation and Advice to Others,108,84,91.25,52.331622961513375,3.046589693411611
+Element ID,dwa_weighted,claude_code,4.A.4.c.1,Performing Administrative Activities,18,14,14.666666666666666,86.29978896103898,2.946542207792208
+Element ID,dwa_weighted,claude_code,4.A.4.c.3,Monitoring and Controlling Resources,3,3,1.3333333333333333,89.33571428571427,3.1599999999999997
+Element ID,pure_only,1p_api,4.A.1.a.1,Getting Information,31,28,31.0,93.66764976958527,2.349032258064516
+Element ID,pure_only,1p_api,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",6,6,6.0,99.08166666666666,2.165
+Element ID,pure_only,1p_api,4.A.1.b.1,"Identifying Objects, Actions, and Events",4,4,4.0,95.2875,2.5571428571428574
+Element ID,pure_only,1p_api,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",9,8,9.0,96.43857142857142,2.579682539682539
+Element ID,pure_only,1p_api,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",4,4,4.0,89.71857142857142,2.2110714285714286
+Element ID,pure_only,1p_api,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",22,22,22.0,92.44461038961038,2.0444805194805196
+Element ID,pure_only,1p_api,4.A.2.a.2,Processing Information,30,26,30.0,95.84252380952381,1.935047619047619
+Element ID,pure_only,1p_api,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,10,9,10.0,82.92557142857142,1.9885714285714287
+Element ID,pure_only,1p_api,4.A.2.a.4,Analyzing Data or Information,100,70,100.0,95.2951,2.3253285714285714
+Element ID,pure_only,1p_api,4.A.2.b.1,Making Decisions and Solving Problems,28,23,28.0,89.30372448979593,2.2520918367346936
+Element ID,pure_only,1p_api,4.A.2.b.2,Thinking Creatively,100,75,100.0,87.74277142857142,2.7179285714285712
+Element ID,pure_only,1p_api,4.A.2.b.3,Updating and Using Relevant Knowledge,2,2,2.0,88.44785714285715,2.5964285714285715
+Element ID,pure_only,1p_api,4.A.2.b.4,Developing Objectives and Strategies,5,4,5.0,86.11657142857143,2.6291428571428574
+Element ID,pure_only,1p_api,4.A.2.b.5,Scheduling Work and Activities,5,4,5.0,95.04028571428572,2.3154285714285714
+Element ID,pure_only,1p_api,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",11,9,11.0,91.66922077922078,2.568571428571428
+Element ID,pure_only,1p_api,4.A.3.b.1,Working with Computers,57,41,57.0,95.41548872180451,2.5137593984962407
+Element ID,pure_only,1p_api,4.A.3.b.6,Documenting/Recording Information,137,114,137.0,93.66010427528674,2.4459749739311785
+Element ID,pure_only,1p_api,4.A.4.a.1,Interpreting the Meaning of Information for Others,13,11,13.0,85.88274725274724,1.9660439560439562
+Element ID,pure_only,1p_api,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",19,19,19.0,92.19278195488722,2.2542857142857144
+Element ID,pure_only,1p_api,4.A.4.a.3,Communicating with People Outside the Organization,13,12,13.0,94.14516483516482,2.165274725274725
+Element ID,pure_only,1p_api,4.A.4.a.5,Assisting and Caring for Others,1,1,1.0,98.17142857142858,2.3242857142857143
+Element ID,pure_only,1p_api,4.A.4.a.6,Selling or Influencing Others,5,5,5.0,97.638,2.1865714285714284
+Element ID,pure_only,1p_api,4.A.4.a.8,Performing for or Working Directly with the Public,12,12,12.0,91.6275,2.104642857142857
+Element ID,pure_only,1p_api,4.A.4.b.3,Training and Teaching Others,12,11,12.0,56.92369047619047,2.1304761904761906
+Element ID,pure_only,1p_api,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",1,1,1.0,97.51285714285714,2.641428571428571
+Element ID,pure_only,1p_api,4.A.4.b.5,Coaching and Developing Others,2,2,2.0,83.28357142857143,2.1414285714285715
+Element ID,pure_only,1p_api,4.A.4.b.6,Providing Consultation and Advice to Others,75,65,75.0,79.56674285714287,2.39392380952381
+Element ID,pure_only,1p_api,4.A.4.c.1,Performing Administrative Activities,12,9,12.0,96.2479761904762,2.2738095238095237
+Element ID,pure_only,claude_ai,4.A.1.a.1,Getting Information,31,28,31.0,63.209032258064525,2.845161290322581
+Element ID,pure_only,claude_ai,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",6,6,6.0,98.52595238095238,2.891666666666667
+Element ID,pure_only,claude_ai,4.A.1.b.1,"Identifying Objects, Actions, and Events",4,4,4.0,62.337500000000006,3.246785714285715
+Element ID,pure_only,claude_ai,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",9,8,9.0,83.96714285714286,3.226825396825397
+Element ID,pure_only,claude_ai,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",4,4,4.0,50.879642857142855,2.6574999999999998
+Element ID,pure_only,claude_ai,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",22,22,22.0,43.00883116883117,2.8695454545454546
+Element ID,pure_only,claude_ai,4.A.2.a.2,Processing Information,30,26,30.0,64.51899999999999,2.9130000000000007
+Element ID,pure_only,claude_ai,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,10,9,10.0,41.61,2.854857142857143
+Element ID,pure_only,claude_ai,4.A.2.a.4,Analyzing Data or Information,100,70,100.0,52.184171428571425,2.957442857142857
+Element ID,pure_only,claude_ai,4.A.2.b.1,Making Decisions and Solving Problems,28,23,28.0,52.595000000000006,2.762704081632653
+Element ID,pure_only,claude_ai,4.A.2.b.2,Thinking Creatively,100,75,100.0,47.76112857142857,3.1732
+Element ID,pure_only,claude_ai,4.A.2.b.3,Updating and Using Relevant Knowledge,2,2,2.0,36.58714285714285,3.085
+Element ID,pure_only,claude_ai,4.A.2.b.4,Developing Objectives and Strategies,5,4,5.0,54.412857142857135,3.1285714285714286
+Element ID,pure_only,claude_ai,4.A.2.b.5,Scheduling Work and Activities,5,4,5.0,80.7502857142857,2.8048571428571427
+Element ID,pure_only,claude_ai,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",11,9,11.0,52.16363636363636,2.9883116883116885
+Element ID,pure_only,claude_ai,4.A.3.b.1,Working with Computers,57,41,57.0,80.31278195488723,3.051954887218045
+Element ID,pure_only,claude_ai,4.A.3.b.6,Documenting/Recording Information,137,114,137.0,62.25333680917623,3.1569655891553703
+Element ID,pure_only,claude_ai,4.A.4.a.1,Interpreting the Meaning of Information for Others,13,11,13.0,41.318681318681314,2.5003296703296702
+Element ID,pure_only,claude_ai,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",19,19,19.0,66.08827067669172,2.57984962406015
+Element ID,pure_only,claude_ai,4.A.4.a.3,Communicating with People Outside the Organization,13,12,13.0,64.71824175824176,2.5318681318681318
+Element ID,pure_only,claude_ai,4.A.4.a.5,Assisting and Caring for Others,1,1,1.0,74.7042857142857,2.525714285714286
+Element ID,pure_only,claude_ai,4.A.4.a.6,Selling or Influencing Others,5,5,5.0,71.09657142857142,3.0637142857142856
+Element ID,pure_only,claude_ai,4.A.4.a.8,Performing for or Working Directly with the Public,12,12,12.0,63.136785714285715,2.5145238095238094
+Element ID,pure_only,claude_ai,4.A.4.b.3,Training and Teaching Others,12,11,12.0,29.299761904761905,2.5883333333333334
+Element ID,pure_only,claude_ai,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",1,1,1.0,63.57285714285714,2.9257142857142857
+Element ID,pure_only,claude_ai,4.A.4.b.5,Coaching and Developing Others,2,2,2.0,41.466428571428565,2.6750000000000003
+Element ID,pure_only,claude_ai,4.A.4.b.6,Providing Consultation and Advice to Others,75,65,75.0,44.76794285714286,2.7474285714285718
+Element ID,pure_only,claude_ai,4.A.4.c.1,Performing Administrative Activities,12,9,12.0,77.33333333333333,2.739404761904762
+Element ID,pure_only,claude_code,4.A.1.a.1,Getting Information,31,28,31.0,77.31129032258066,2.9978801843317977
+Element ID,pure_only,claude_code,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",6,6,6.0,99.10571428571431,3.049523809523809
+Element ID,pure_only,claude_code,4.A.1.b.1,"Identifying Objects, Actions, and Events",4,4,4.0,78.57214285714286,3.4417857142857144
+Element ID,pure_only,claude_code,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",9,8,9.0,92.3452380952381,3.3507936507936513
+Element ID,pure_only,claude_code,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",4,4,4.0,56.1875,2.9917857142857143
+Element ID,pure_only,claude_code,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",22,22,22.0,74.69357142857143,2.807987012987013
+Element ID,pure_only,claude_code,4.A.2.a.2,Processing Information,30,26,30.0,85.92719047619046,2.794571428571429
+Element ID,pure_only,claude_code,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,10,9,10.0,68.67357142857142,2.9031428571428575
+Element ID,pure_only,claude_code,4.A.2.a.4,Analyzing Data or Information,100,70,100.0,75.338,3.2515428571428573
+Element ID,pure_only,claude_code,4.A.2.b.1,Making Decisions and Solving Problems,28,23,28.0,69.55668367346938,3.086173469387755
+Element ID,pure_only,claude_code,4.A.2.b.2,Thinking Creatively,100,75,100.0,67.0526,3.530728571428571
+Element ID,pure_only,claude_code,4.A.2.b.3,Updating and Using Relevant Knowledge,2,2,2.0,72.89714285714285,3.4592857142857145
+Element ID,pure_only,claude_code,4.A.2.b.4,Developing Objectives and Strategies,5,4,5.0,76.69342857142856,3.402571428571428
+Element ID,pure_only,claude_code,4.A.2.b.5,Scheduling Work and Activities,5,4,5.0,88.86514285714286,3.039714285714286
+Element ID,pure_only,claude_code,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",11,9,11.0,82.56064935064936,3.2780519480519477
+Element ID,pure_only,claude_code,4.A.3.b.1,Working with Computers,57,41,57.0,88.24436090225564,3.2790225563909776
+Element ID,pure_only,claude_code,4.A.3.b.6,Documenting/Recording Information,137,114,137.0,80.66771637122001,3.385151199165797
+Element ID,pure_only,claude_code,4.A.4.a.1,Interpreting the Meaning of Information for Others,13,11,13.0,52.69164835164835,2.470879120879121
+Element ID,pure_only,claude_code,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",19,19,19.0,80.86481203007519,2.6956390977443605
+Element ID,pure_only,claude_code,4.A.4.a.3,Communicating with People Outside the Organization,13,12,13.0,73.45923076923079,2.5547252747252753
+Element ID,pure_only,claude_code,4.A.4.a.5,Assisting and Caring for Others,1,1,1.0,87.0442857142857,3.0157142857142856
+Element ID,pure_only,claude_code,4.A.4.a.6,Selling or Influencing Others,5,5,5.0,92.17457142857143,3.41
+Element ID,pure_only,claude_code,4.A.4.a.8,Performing for or Working Directly with the Public,12,12,12.0,68.31273809523809,2.6075
+Element ID,pure_only,claude_code,4.A.4.b.3,Training and Teaching Others,12,11,12.0,31.425238095238097,2.7967857142857144
+Element ID,pure_only,claude_code,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",1,1,1.0,91.29142857142855,3.3385714285714285
+Element ID,pure_only,claude_code,4.A.4.b.5,Coaching and Developing Others,2,2,2.0,47.38357142857143,2.922142857142857
+Element ID,pure_only,claude_code,4.A.4.b.6,Providing Consultation and Advice to Others,75,65,75.0,51.5328380952381,3.0248761904761907
+Element ID,pure_only,claude_code,4.A.4.c.1,Performing Administrative Activities,12,9,12.0,86.2579761904762,2.8585714285714285

@@ -1,0 +1,13 @@
+source,rank_controls,n_tasks,design_rank,residual_rank_correlation
+1p_api,unadjusted,941,1,-0.28373725902232483
+1p_api,GWA_profile,941,32,-0.2841834343927646
+1p_api,GWA_and_major_SOC,941,52,-0.3094202268344256
+1p_api,GWA_and_detailed_SOC,941,384,-0.31381143428361286
+claude_ai,unadjusted,941,1,0.21766067039187606
+claude_ai,GWA_profile,941,32,0.21055673252985185
+claude_ai,GWA_and_major_SOC,941,52,0.19931606640553085
+claude_ai,GWA_and_detailed_SOC,941,384,0.2132265970787779
+claude_code,unadjusted,941,1,0.11494527474293746
+claude_code,GWA_profile,941,32,0.047400877759505626
+claude_code,GWA_and_major_SOC,941,52,0.03739527786796408
+claude_code,GWA_and_detailed_SOC,941,384,0.04281641704819875
